@@ -25,6 +25,13 @@ It focuses on automating different features of the [Pinterest](https://www.pinte
 ---
 
 ## 📂 Project Structure  
+NewTest.Pinterest/
+│── AppTest.java # Main test class with different scenarios
+│── TestData.java # Test data (emails, passwords, names…)
+│── pom.xml # Maven dependencies
+│── README.md # Project documentation
+
+
 
 ---
 
