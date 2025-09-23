@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="8" total="10" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:١٣ غرينتش+٠٣:٠٠" name="Default suite" finished-at="٢٠٢٥-٠٩-١١T٠٤:٥٨:٠١ غرينتش+٠٣:٠٠" duration-ms="47841">
+    <groups>
+    </groups>
+    <test started-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:١٣ غرينتش+٠٣:٠٠" name="Default test" finished-at="٢٠٢٥-٠٩-١١T٠٤:٥٨:٠١ غرينتش+٠٣:٠٠" duration-ms="47841">
+      <class name="NewTest.Pintrest.AppTest">
+        <test-method is-config="true" signature="mysetup()[pri:0, instance:NewTest.Pintrest.AppTest@7d42c224]" started-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:١٣ غرينتش+٠٣:٠٠" name="mysetup" finished-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:١٩ غرينتش+٠٣:٠٠" duration-ms="5950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mysetup -->
+        <test-method signature="Login()[pri:2, instance:NewTest.Pintrest.AppTest@7d42c224]" started-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:١٩ غرينتش+٠٣:٠٠" name="Login" finished-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:٣٠ غرينتش+٠٣:٠٠" duration-ms="11504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="logout()[pri:10, instance:NewTest.Pintrest.AppTest@7d42c224]" started-at="٢٠٢٥-٠٩-١١T٠٤:٥٧:٣٠ غرينتش+٠٣:٠٠" name="logout" finished-at="٢٠٢٥-٠٩-١١T٠٤:٥٨:٠١ غرينتش+٠٣:٠٠" duration-ms="30338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+      </class> <!-- NewTest.Pintrest.AppTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
